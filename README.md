@@ -22,10 +22,10 @@ This repo has a selection of the slides. Internal names and details have been re
 | Session | Topic |
 |---|---|
 | 01 | [Terraform: Start from Zero](https://github.com/palakbhawsar98/Terraform-Learning-Series/blob/main/PE%20CoP%20-%20L%26D%20-%20Session%2001%20-%20Terraform%20-%20Start%20from%20Zero.pdf) |
-| 02 | [Terraform Beyond Basics]([./02-beyond-basics.pdf](https://github.com/palakbhawsar98/Terraform-Learning-Series/blob/main/PE%20CoP%20-%20L%26D%20-%20Session%2002%20-%20Terraform%20Beyond%20Basics%20.pdf) |
+| 02 | [Terraform Beyond Basics](https://github.com/palakbhawsar98/Terraform-Learning-Series/blob/main/PE%20CoP%20-%20L%26D%20-%20Session%2002%20-%20Terraform%20Beyond%20Basics%20.pdf) |
 | 04 | [Azure DevOps and HCP Terraform Integration](https://github.com/palakbhawsar98/Terraform-Learning-Series/blob/main/PE%20CoP%20-%20L%26D%20-%20Session%2004%20-%20Azure%20DevOps%20%26%20Terraform%20Cloud%20Integration.pdf) |
 | 05 | [Advanced Features, Part 1](https://github.com/palakbhawsar98/Terraform-Learning-Series/blob/main/PE%20CoP%20-%20L%26D%20-%20Session%2005%20-%20Terraform%20Advanced%20Features-1.pdf) |
-| 06 | [Advanced Features, Part 2]([./06-advanced-features-part-2.pdf](https://github.com/palakbhawsar98/Terraform-Learning-Series/blob/main/PE%20CoP%20-%20L%26D%20-%20Session%2006%20-%20Terraform%20Advance%20Features%20-%202.pdf) |
+| 06 | [Advanced Features, Part 2](https://github.com/palakbhawsar98/Terraform-Learning-Series/blob/main/PE%20CoP%20-%20L%26D%20-%20Session%2006%20-%20Terraform%20Advance%20Features%20-%202.pdf) |
 | 08 | [Terraform State, Part 1](https://github.com/palakbhawsar98/Terraform-Learning-Series/blob/main/PE%20CoP%20-%20L%26D%20-%20Session%2008%20-%20Terraform%20State%20Basics%20Part%201.pdf) |
 | 09 | [Terraform State, Part 2](https://github.com/palakbhawsar98/Terraform-Learning-Series/blob/main/PE%20CoP%20-%20L%26D%20-%20Session%2009%20-%20Terraform%20State%20Part%202.pdf) |
 
