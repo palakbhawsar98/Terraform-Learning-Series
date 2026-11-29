@@ -17,7 +17,7 @@ This repo has a selection of the slides. Internal names and details have been re
 
 | Session | Topic |
 |---|---|
-| 01 | [Terraform: Start from Zero](./01-start-from-zero.pdf) |
+| 01 | [Terraform: Start from Zero](https://github.com/palakbhawsar98/Terraform-Learning-Series/blob/main/PE%20CoP%20-%20L%26D%20-%20Session%2001%20-%20Terraform%20-%20Start%20from%20Zero.pdf) |
 | 02 | [Terraform Beyond Basics](./02-beyond-basics.pdf) |
 | 04 | [Azure DevOps and HCP Terraform Integration](./04-azure-devops-hcp-terraform.pdf) |
 | 05 | [Advanced Features, Part 1](./05-advanced-features-part-1.pdf) |
